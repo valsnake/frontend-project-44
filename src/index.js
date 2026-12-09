@@ -13,7 +13,7 @@ const runGameLogic = (description, getQuestionAndAnswer) => {
     const answer = readlineSync.question('Your answer: ')
 
     if (answer !== correctAnswer) {
-      console.log(`'${answer}' is wrong answer ;(. Correct answer was '${correctAnswer}'.`)
+      console.log(`'${answer}' is the wrong answer ;(. The correct answer was '${correctAnswer}'.`)
       console.log(`Let's try again, ${name}!`)
       return
     }
