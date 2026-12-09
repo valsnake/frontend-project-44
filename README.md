@@ -28,17 +28,11 @@ brain-even
 
 | Шаг | Игра | Запуск из проекта | Asciinema |
 | --- | --- | --- | --- |
-| 6 | Проверка на чётность | `make brain-even` | [Установка, победа и поражение](demos/brain-even.cast) |
-| 7 | Калькулятор | `make brain-calc` | [Победа и поражение](demos/brain-calc.cast) |
-| 8 | Наибольший общий делитель | `make brain-gcd` | [Победа и поражение](demos/brain-gcd.cast) |
-| 9 | Арифметическая прогрессия | `make brain-progression` | [Победа и поражение](demos/brain-progression.cast) |
-| 10 | Простое ли число? | `make brain-prime` | [Победа и поражение](demos/brain-prime.cast) |
-
-Записи можно открыть локально с помощью Asciinema.
-
-```sh
-asciinema play demos/brain-even.cast
-```
+| 6 | Проверка на чётность | `make brain-even` | [Установка, победа и поражение](https://asciinema.org/a/LO08HFAtxfaR56l1) |
+| 7 | Калькулятор | `make brain-calc` | [Победа и поражение](https://asciinema.org/a/8dejDmpmse5fc90W) |
+| 8 | Наибольший общий делитель | `make brain-gcd` | [Победа и поражение](https://asciinema.org/a/jhhZaLoIQT5kqapK) |
+| 9 | Арифметическая прогрессия | `make brain-progression` | [Победа и поражение](https://asciinema.org/a/eWTIVVHYQfA2HDMa) |
+| 10 | Простое ли число? | `make brain-prime` | [Победа и поражение](https://asciinema.org/a/tyQ1dBrQfseGW1EA) |
 
 ## Проверка кода
 
